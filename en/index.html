@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CelestialElora | Systemic Audits & Resets for Individuals, Families & Organizations</title>
-    <meta name="description" content="CelestialElora helps individuals, families, leaders, and organizations break through underlying blockages via Systemic Audits and Resets. Immediate clarity, no drawn-out programs.">
+    <title>CelestialElora | Systemic Audits & Resets for Individuals & Families</title>
+    <meta name="description" content="CelestialElora helps individuals and families break through blockages via Systemic Audits and Resets. Direct insight, no drawn-out tracks. Request a scan.">
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght=0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Cinzel:wght=400;500&display=swap" rel="stylesheet">
     <style>
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -29,7 +29,7 @@
         }
         .logo { font-family: var(--font-display); font-size: 18px; letter-spacing: 0.3em; text-decoration: none; color: var(--text-main); text-transform: uppercase; }
         
-        .nav-links { display: flex; gap: 18px; list-style: none; align-items: center; }
+        .nav-links { display: flex; gap: 20px; list-style: none; align-items: center; }
         .nav-links a { font-family: var(--font-display); font-size: 11px; text-decoration: none; color: var(--text-main); text-transform: uppercase; transition: 0.3s; }
         .nav-links a:hover { color: var(--gold); }
         .nav-links a.switch-page { border: 1px solid var(--gold); padding: 5px 10px; border-radius: 2px; }
@@ -39,7 +39,7 @@
         .hero-label { font-family: var(--font-display); font-size: 12px; color: var(--gold); letter-spacing: 0.4em; text-transform: uppercase; margin-bottom: 20px; }
         .hero-name { font-size: clamp(35px, 8vw, 65px); font-weight: 300; margin-bottom: 20px; text-transform: uppercase; line-height: 1.1; }
         .hero-name em { font-style: italic; color: var(--gold); font-weight: 400; }
-        .hero-tagline { max-width: 750px; margin: 0 auto 40px; font-size: 22px; font-style: italic; color: var(--grey); }
+        .hero-tagline { max-width: 700px; margin: 0 auto 40px; font-size: 22px; font-style: italic; color: var(--grey); }
 
         /* ABOUT SECTION */
         #over { padding: 100px 40px; max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
@@ -75,12 +75,11 @@
         .over-content { text-align: left; }
 
         /* SERVICES GRID */
-        .diensten-section { padding: 100px 20px; background: #fff; }
-        .diensten-section.corporate-bg { background: var(--dark-bg); border-top: 1px solid rgba(184, 150, 77, 0.2); border-bottom: 1px solid rgba(184, 150, 77, 0.2); }
+        #diensten { padding: 100px 20px; background: #fff; }
         .diensten-section-title { text-align: center; margin-bottom: 40px; }
+        .diensten-sub-divider { max-width: 1400px; margin: 70px auto 40px; padding-top: 50px; border-top: 1px solid rgba(184, 150, 77, 0.3); text-align: center; }
         .diensten-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; max-width: 1400px; margin: 0 auto; }
         .dienst-card { background: var(--dark-bg); padding: 40px; border: 1px solid rgba(184, 150, 77, 0.15); transition: 0.4s ease; display: flex; flex-direction: column; }
-        .corporate-bg .dienst-card { background: #ffffff; }
         .dienst-card:hover { border-color: var(--gold); transform: translateY(-10px); box-shadow: 0 10px 30px rgba(184, 150, 77, 0.1); }
         .dienst-number { font-size: 35px; color: var(--gold); opacity: 0.3; font-family: var(--font-body); }
         .dienst-name { font-family: var(--font-body); font-size: 24px; font-weight: 600; margin: 10px 0; color: #000; }
@@ -95,7 +94,7 @@
         .btn-primary:hover { background: transparent; color: var(--gold); }
 
         /* CONTACT */
-        #contact { padding: 100px 20px; text-align: center; background: #fff; clear: both; width: 100%; display: block; }
+        #contact { padding: 100px 20px; text-align: center; background: var(--dark-bg); clear: both; width: 100%; display: block; }
         #contact .hero-name { margin-bottom: 10px; }
 
         /* RESPONSIVE DESIGN */
@@ -117,23 +116,23 @@
 <nav>
     <a href="#" class="logo">CelestialElora</a>
     <ul class="nav-links">
-        <li><a href="#diensten-particulieren">Individuals &amp; Families</a></li>
-        <li><a href="#diensten-bedrijven">Corporate</a></li>
-        <li><a href="https://tamaraesseveld-sys.github.io/celestialeloramaster/" style="color: var(--gold); font-weight: 600;">Group Reset</a></li>
+        <li><a href="#diensten">Offerings Individuals</a></li>
+        <li><a href="https://tamaraesseveld-sys.github.io/celestialeloramaster/" style="color: var(--gold); font-weight: 600;">Group Reset Sign-Up</a></li>
         <li><a href="#over">About Tamara</a></li>
         <li><a href="https://laposta.nl/f/ssuhizunl3rw" target="_blank">Newsletter</a></li>
         <li><a href="#contact">Contact</a></li>
-        <li><a href="../Particulieren.html" class="switch-page">NL</a></li>
+        <li><a href="zakelijk.html" class="switch-page">For Business</a></li>
+        <li><a href="../" style="color: var(--gold); font-weight: 600;">NL</a></li>
     </ul>
 </nav>
 
 <section id="hero">
-    <p class="hero-label">Personal Foundation &amp; Corporate Alignment</p>
+    <p class="hero-label">Personal Foundation &amp; Inner Peace</p>
     <h1 class="hero-name">Systemic Audits &amp; <em>Resets</em></h1>
-    <p class="hero-tagline">"Calm, sustainable growth, and effective leadership start at the base. I resolve deeper-lying blockages in personal lives, families, and organizational structures."</p>
+    <p class="hero-tagline">"Peace and fulfillment begin at the core. I resolve the deeper-lying blockages in your personal life and family."</p>
     <div style="display: flex; gap: 20px; flex-wrap: wrap; justify-content: center;">
-        <a href="#diensten-particulieren" class="btn-primary">Individuals &amp; Families</a>
-        <a href="#diensten-bedrijven" class="btn-primary" style="background: transparent; color: var(--gold);">Corporate &amp; Organizations</a>
+        <a href="#diensten" class="btn-primary">View Offerings</a>
+        <a href="https://tamaraesseveld-sys.github.io/celestialeloramaster/" class="btn-primary" style="background: transparent; color: var(--gold);">Group Reset Sign-Up</a>
     </div>
 </section>
 
@@ -144,29 +143,30 @@
             <polygon points="200,40 346,130 346,270 200,360 54,270 54,130" fill="none" stroke="#b8964d" stroke-width="0.5"/>
             <circle cx="200" cy="200" r="120" fill="none" stroke="#b8964d" stroke-width="0.5"/>
         </svg>
-        <img src="../tamara-blueprint.jpg" alt="Celestial Elora" class="portrait-frame">
+        <img src="tamara-blueprint.jpg" alt="Celestial Elora" class="portrait-frame">
     </div>
     <div class="over-content">
         <p class="hero-label">Systemic Audits &amp; Resets</p>
-        <h2 class="hero-name" style="font-size: 40px;">I am <em>Celestial</em></h2>
-        <p style="margin-bottom: 15px;">My work begins where conversations, advice, traditional programs, and standard management models often stop.</p>
-        <p style="margin-bottom: 15px;">Whether you are stuck in your personal life or family, or facing recurring friction, stagnating results, or leadership misalignment within an organization: beneath the surface, deeper patterns are at play that logical thinking or political noise cannot resolve.</p>
-        <p style="margin-bottom: 15px;">During an Audit, I expose with pinpoint accuracy where the blockage or friction is located. Then I guide a targeted Reset of the foundation, restoring calm, clarity, direction, and decisive power—without months-long talk sessions or drawn-out trajectories.</p>
+        <h2 class="hero-name" style="font-size: 40px;">I Am <em>Celestial</em></h2>
+        <p style="margin-bottom: 15px;">My work begins where conversations, advice, and traditional tracks often stop.</p>
+        <p style="margin-bottom: 15px;">If you have landed on this page, you are feeling stuck somewhere. In your personal life or within your family. You sense that something is playing out beneath the surface, yet logical thinking, talking it through, or simply trying even harder doesn't get you to the true core.</p>
+        <p style="margin-bottom: 15px;">That is precisely where I step in. I analyze and scan the deeper-lying patterns of individuals and families. I don't look at surface symptoms, but expose why certain situations keep repeating or why the desired movement fails to happen.</p>
+        <p style="margin-bottom: 15px;">During an Audit, I make crystal clear where the blockage or friction sits. Next, I guide a targeted Reset of the foundation so that space, calm, direction, and decisive power return immediately. No months-long talk sessions or drawn-out tracks, but a fast, guaranteed examination of what is truly going on.</p>
         
-        <h3 style="font-family: var(--font-display); font-size: 16px; color: var(--gold); margin-top: 25px; margin-bottom: 10px; text-transform: uppercase;">Approach &amp; Applications</h3>
-        <p style="margin-bottom: 15px;">I consciously work with a limited number of private clients and corporate audits at a time to ensure depth, precision, and quality.</p>
-        <p style="margin-bottom: 15px;">To apply, send an email to <strong>tamara.esseveld@live.nl</strong> with the subject: <em>APPLICATION – [Name of the service / Organization]</em>.</p>
-        <p style="margin-bottom: 15px; font-size: 16px; color: var(--grey);">Briefly state who the application is for, what you are currently running up against, and your desired timeframe. You will receive a response with the next steps within 24 to 48 hours.</p>
+        <h3 style="font-family: var(--font-display); font-size: 16px; color: var(--gold); margin-top: 25px; margin-bottom: 10px; text-transform: uppercase;">Approach &amp; Requests</h3>
+        <p style="margin-bottom: 15px;">I consciously work with a limited number of clients at a time. Every request therefore starts with a brief selection to determine whether there is a match.</p>
+        <p style="margin-bottom: 15px;">Would you like to submit a request? Send an email to <strong>tamara.esseveld@live.nl</strong> with the subject line: <em>REQUEST – [Name of the service]</em></p>
+        <p style="margin-bottom: 15px; font-size: 16px; color: var(--grey);">Briefly include: who the request is for, what you are currently running up against, and why now is the right moment for you to follow through. You will receive a response with next steps within 48 hours.</p>
 
-        <p style="margin-top: 20px; font-style: italic; color: var(--gold);">Ready to restore clarity, control, and alignment?</p>
+        <p style="margin-top: 20px; font-style: italic; color: var(--gold);">Ready to restore the agency and foundation of your life?</p>
     </div>
 </section>
 
-<!-- INDIVIDUALS & FAMILIES -->
-<section id="diensten-particulieren" class="diensten-section">
+<section id="diensten">
     
+    <!-- PART 1: AS ALCHEMIST (01 - 04) -->
     <div class="diensten-section-title">
-        <p class="hero-label">Individuals &amp; Families</p>
+        <p class="hero-label">As Alchemist — Systemic Audits &amp; Resets</p>
         <h2 style="font-size: 40px; font-weight: 300; text-transform: uppercase;">Personal Foundation &amp; Alignment</h2>
     </div>
     
@@ -175,53 +175,53 @@
         <div class="dienst-card">
             <div class="dienst-number">01</div>
             <h3 class="dienst-name">The Personal Flash Scan</h3>
-            <p class="dienst-desc">For those who are stuck in persistent situations and want the true cause brought to the surface immediately.
+            <p class="dienst-desc">For anyone stuck in stubborn situations who wants the true cause brought to the surface right away.
 
 One focused question. One razor-sharp insight.
-Do you feel like you keep hitting the same wall, but can't quite put your finger on it? The Personal Flash Scan is a fast, in-depth analysis of your current situation. Ideal for those who have no need for long talk sessions, but want to know immediately where the knot is.
+Do you feel like you keep hitting the same wall, yet can't quite put your finger on why? The Personal Flash Scan is a fast, in-depth analysis of your current situation. Ideal for anyone who doesn't need long talk sessions, but wants to know immediately where the knot is.
 
 During this scan, you bring one concrete question or situation. I examine your personal situation and analyze, among other things:
-- Your load capacity and energy balance: Where is your energy currently leaking away?
-- Underlying patterns: Which unconscious beliefs or habits keep the situation in place?
-- Blockages and friction: Where is progress stagnating in your work, relationships, or personal growth?
+- Your capacity and energy balance: Where is your energy currently leaking away?
+- Underlying patterns: Which unconscious beliefs or habits are keeping the situation in place?
+- Blockages and friction: Where is progress stalling in your work, relationships, or personal growth?
 
-Examples of questions:
+Example questions:
 "Why do I keep hitting the same boundary?"
-"Why does my current situation cost me so much energy?"
-"Why can't I manage to make a certain decision?"
+"Why does my current situation cost me so much excessive energy?"
+"Why can't I seem to make a certain decision?"
 
-Result: Direct clarity about the core of the problem, regained calm, and the exact tools to take full control of your life again.</p>
-            <div class="prijs-tag">From €144</div>
+Result: Immediate clarity on the core of the problem, regained peace, and the exact tools to take full ownership of your life again.</p>
+            <div class="prijs-tag">Starting at €144</div>
         </div>
           
         <!-- BOX 02 -->
         <div class="dienst-card">
             <div class="dienst-number">02</div>
             <h3 class="dienst-name">The Deep System Reset</h3>
-            <p class="dienst-desc">For those who feel that one audit is not enough and want to realign the entire blueprint.
+            <p class="dienst-desc">For anyone who feels one audit isn't enough and wants to realign the entire blueprint.
 
-For those who don't just want insight, but want to actually implement and anchor the change. You now know where the bottlenecks are. Now it is time to break the patterns for good and breathe new life into your foundation.
+For those who don't just want insight, but want to genuinely implement and anchor the change. You already know where the bottlenecks are. Now it's time to break the patterns for good and breathe new life into your foundation.
 
 - Basic Reset — Direct Recalibration (€222)
-A focused, one-time intervention around one specific theme. Includes an extensive analysis, targeted reset session, and personal feedback with concrete action points.
+A focused, one-off intervention around one specific theme. Includes a thorough analysis, a targeted reset session, and personal feedback with concrete action points.
 
 - Deep System Reset Intensive — 3 Days (€333)
-For deeper-lying patterns that require more attention. Over three days, we work intensively on the analysis, the shift, and the anchoring process. Daily alignment during integration.
+For deeper-lying patterns that require more attention. Over three days, we work intensively on the analysis, the shift, and the anchoring process. Daily check-ins during integration.
 
-- Elite VIP Reset — 3 Months Integration Trajectory (€555)
-For complex personal or family issues. 5 powerful 1-on-1 reset sessions spread over 3 months (M1: 2x Reset, M2: 2x Reset, M3: 1x Reset), including an environmental scan of your living space and final report.
+- Elite VIP Reset — 3-Month Integration Track (€555)
+For complex personal or family issues. 5 powerful 1-on-1 reset sessions spread over 3 months (M1: 2x Reset, M2: 2x Reset, M3: 1x Reset), including an environment scan of your living space and a final report.
 
-Result: A stable and clear foundation. Old, limiting patterns are broken, immediately bringing calm to your mind, sharpness to your choices, and natural forward momentum.</p>
-            <div class="prijs-tag">From €222</div>
+Result: A stable and clear foundation. Old, limiting patterns are broken, bringing immediate calm in your head, clarity in your choices, and natural forward momentum.</p>
+            <div class="prijs-tag">Starting at €222</div>
         </div>
 
         <!-- BOX 03 -->
         <div class="dienst-card">
             <div class="dienst-number">03</div>
             <h3 class="dienst-name">The Family Blueprint Scan</h3>
-            <p class="dienst-desc">For families in which a pattern does not seem to lie with just one person.
+            <p class="dienst-desc">For families in which a pattern doesn't seem to sit with just one person.
                 
-Here I don't look at one individual, but at the dynamics between family members.
+Here I don't look at one individual, but at the dynamic between family members.
 
 We analyze, among other things:
 - Recurring tensions within the family
@@ -230,146 +230,89 @@ We analyze, among other things:
 - Where the greatest strain becomes visible within the family system
 
 Rates:
-Family Scan Small (2/3 persons) — €333
-Family Scan Large (4/5 persons) — €499
+Family Scan Small (2/3 people) — €333
+Family Scan Large (4/5 people) — €499
 XL — €555 / upon request</p>
-            <div class="prijs-tag">From €333</div>
+            <div class="prijs-tag">Starting at €333</div>
         </div>
 
         <!-- BOX 04 -->
         <div class="dienst-card">
             <div class="dienst-number">04</div>
             <h3 class="dienst-name">The APK System Reset</h3>
-            <p class="dienst-desc">Measuring is knowing: A fast, thorough inspection of your personal engine.
+            <p class="dienst-desc">Measuring is knowing: A quick, thorough check-up of your personal engine.
 
-Please note: This APK is exclusively available to clients who have previously completed a Reset and must take place within 3 months after your first Reset.
+Please note: This APK can only be booked by clients who have completed a Reset previously and must take place within 3 months after your first Reset.
 
-Just like you periodically bring your car to the garage for an APK (periodic inspection), your own system sometimes needs a short, sharp recalibration after a Reset to stay on course.
+Just like you periodically bring your car to the garage for an inspection, your own system sometimes needs a short, sharp recalibration after a Reset to stay on course.
 
-The APK System Reset is a fast inspection in which we measure with pinpoint accuracy where friction exists, where energy may be leaking again, and which parts need maintenance.
+The APK System Reset is a quick check-up in which we pinpoint where friction sits, where energy may be leaking again, and which parts need maintenance.
 
 What we scan:
 - Physical &amp; mental energy level: Where is battery voltage draining unnoticed?
 - Underlying blockages: Which ingrained patterns are resurfacing?
-- Course &amp; Action power: Are you staying on the right track and where is adjustment needed?
+- Course &amp; Drive: Are you moving in the right direction and where is fine-tuning needed?
 
-Result: A direct status update of your foundation and a clear tuning so you can keep moving forward with a clean engine.</p>
+Result: A direct status update of your foundation plus a clear adjustment. You drive off with a clean engine and clear fuel.</p>
             <div class="prijs-tag">€188 (Within 3 months after first Reset)</div>
         </div>
+    </div>
 
+    <!-- PART 2: AS MEDIUM & SEER (FROM 05) -->
+    <div class="diensten-sub-divider">
+        <p class="hero-label">As Medium &amp; Seer — Perception &amp; Energetic Insight</p>
+        <h3 style="font-size: 32px; font-weight: 300; text-transform: uppercase;">Seeing What Plays Out Beneath The Surface</h3>
+    </div>
+
+    <div class="diensten-grid">
         <!-- BOX 05 -->
         <div class="dienst-card">
             <div class="dienst-number">05</div>
             <h3 class="dienst-name">Photo Remote Viewing &amp; Flash Scan Combi</h3>
-            <p class="dienst-desc">A powerful combination package for those who want an analysis through an image and want to connect it directly to a sharp systemic audit.
+            <p class="dienst-desc">A powerful combination package for those who want a look through an image and pair it directly with a sharp systemic check-up.
 
-Based on a photo you provide, I tune in to your situation through remote viewing and energetic perception, combining this with the precision of The Personal Flash Scan.
+Based on a photo you provide, I tune in to your situation through remote viewing and energetic perception and combine this with the precision of The Personal Flash Scan.
 
 What we include in this combination package:
-- Remote Viewing (Present, Past &amp; Future): Perceiving what is truly happening around the image/situation at that moment, which lines from the past carry over, and what movement is emerging toward the future.
-- Aura &amp; Chakras: Insight into your energetic state, tensions, blockages, and energy leaks within your system.
-- Connection with The Personal Flash Scan: We translate the perceptions directly to your specific question, load capacity, underlying patterns, and points of friction.
+- Remote Viewing (Present, Past &amp; Future): Perceiving what is truly happening around the image/situation at that moment, which threads from the past carry forward, and which movement is emerging toward the future.
+- Aura &amp; Chakras: Insight into the energetic state, tensions, blockages, and energy leaks in your system.
+- Link with The Personal Flash Scan: We translate the perceptions directly to your concrete question, capacity, underlying patterns, and friction points.
 
-Result: Razor-sharp insight into the timeline, your energy and chakra system, and the true core behind the situation, so you know immediately where you stand and what step is needed next.</p>
+Result: Crystal-clear insight into the timeline, your energy and chakra system, and the true core behind the situation, so you know immediately where you stand and what step is needed now.</p>
             <div class="prijs-tag">Combi-package — €222</div>
         </div>
-    </div>
 
-</section>
-
-<!-- CORPORATE & ORGANIZATIONS -->
-<section id="diensten-bedrijven" class="diensten-section corporate-bg">
-    
-    <div class="diensten-section-title">
-        <p class="hero-label">Corporate &amp; Organizations</p>
-        <h2 style="font-size: 40px; font-weight: 300; text-transform: uppercase;">Organizational Dynamics &amp; Leadership</h2>
-    </div>
-    
-    <div class="diensten-grid">
-        <!-- CORPORATE BOX 01 -->
+        <!-- BOX 06 -->
         <div class="dienst-card">
-            <div class="dienst-number">01</div>
-            <h3 class="dienst-name">Executive Strategic Flash Scan</h3>
-            <p class="dienst-desc">For leaders, entrepreneurs, and C-level executives facing a crucial decision or experiencing stagnation.
+            <div class="dienst-number">06</div>
+            <h3 class="dienst-name">Aura &amp; Chakra Reading</h3>
+            <p class="dienst-desc">A clear energetic attunement to your energy field and chakras to see where energy flows and where tension is held.
 
-One strategic issue. One in-depth analysis.
-Are you stuck on a strategic decision, experiencing unexplained friction within the leadership team, or looking to test the viability of a new direction?
+Often you notice through fatigue, irritability, or a heavy feeling that something energetically is out of balance, without being able to pinpoint why. In this reading, I tune in to your energy field.
 
-During this scan, we analyze:
-- The undercurrent within the leadership layer
-- Hidden blockages regarding growth and revenue
-- Blind spots in decision-making and strategy
+What we look at:
+- The state and clarity of your aura and where any energy leaks or outside influences sit
+- Which chakras are open and flowing and where tension or stagnation is noticeable
+- What this means for your calm, emotional balance, and daily energy
 
-Result: Immediate sharpness, removing doubt, and a clear roadmap for leadership.</p>
-            <div class="prijs-tag">Upon request</div>
-        </div>
-          
-        <!-- CORPORATE BOX 02 -->
-        <div class="dienst-card">
-            <div class="dienst-number">02</div>
-            <h3 class="dienst-name">Operations Reset &amp; Burn-out Intervention</h3>
-            <p class="dienst-desc">3-Day Intensive Intervention for Absenteeism, Overload &amp; Burn-out.
-
-When employees, key figures, or managers drop out due to burn-out or long-term sick leave, that is rarely just an individual issue. It is a symptom of overload and imbalance in the undercurrent of the entire system.
-
-In this 3-day intensive intervention, we address the root cause of energy leaks and dropout:
-- Uncovering causes of absenteeism: Where do work processes chafe and where does energy leak away unnoticed?
-- Restoring load capacity: Razor-sharp insight into boundaries, resilience, and breaking overextension within teams.
-- Acute symptom &amp; system analysis: Immediate relief for the affected employee/manager and restructuring of the team to prevent recurrence.
-- Streamlined workflows &amp; calm: Reorganizing roles and expectations for a sustainable, healthy work environment.
-
-Result: Rapid restoration of calm, reduction of absenteeism costs, increased resilience, and a healthy operational foundation.</p>
-            <div class="prijs-tag">Upon request / Custom</div>
-        </div>
-
-        <!-- CORPORATE BOX 03 -->
-        <div class="dienst-card">
-            <div class="dienst-number">03</div>
-            <h3 class="dienst-name">Organizational Calm &amp; Strategic Growth</h3>
-            <p class="dienst-desc">Long-term guidance for leaders and teams who truly want to move forward.
-
-Many companies get stuck on the same recurring issues: departments working past each other, indecisiveness at the top, or a new strategy that looks great on paper but fails to gain traction in practice. When core collaboration chafes, it costs immense energy, money, and job satisfaction.
-
-Service 03 helps restore calm and clear direction within the company:
-- Aligning on one line: Quickly resolving disagreements and ambiguities within the board or management team.
-- Changes that actually succeed: Ensuring new plans and agreements are genuinely followed through on the work floor.
-- Less dependency on the owner: Structuring the organization so the business runs smoothly even when the founder or CEO steps away.
-- Dedicated sparring partner in the background: Independent advice and guidance during major decisions such as reorganization, acquisition, or rapid growth.
-
-Result: A cleanly aligned organization ready for sustainable scaling and healthy growth.</p>
-            <div class="prijs-tag">Custom trajectory</div>
-        </div>
-
-        <!-- CORPORATE BOX 04 -->
-        <div class="dienst-card">
-            <div class="dienst-number">04</div>
-            <h3 class="dienst-name">Executive Systemic Sparring</h3>
-            <p class="dienst-desc">Ongoing sounding-board support for the CEO, business owner, or executive board.
-
-As a leader, you sometimes stand alone. With Executive Systemic Sparring, you have an independent, sharp sparring partner by your side looking beneath the surface of daily operations.
-
-- Monthly strategic audit session
-- Direct reflection on acute issues or conflicts
-- Ongoing monitoring of your personal and business alignment
-
-Result: Sharpness in decisions, preventing costly missteps, and a leader standing strong in their foundation.</p>
-            <div class="prijs-tag">Periodic retainer trajectory</div>
+Result: An honest and structured energetic insight with clear direction on where to focus your attention and rest.</p>
+            <div class="prijs-tag">Rate — €88</div>
         </div>
     </div>
 
 </section>
 
 <section id="contact">
-    <h2 class="hero-name">Ready for <em>Calm &amp; Clarity</em>?</h2>
-    <p style="margin-bottom: 30px;">Get in touch directly to request your scan, trajectory, or corporate intake.</p>
+    <h2 class="hero-name">Ready for <em>Peace &amp; Clarity</em>?</h2>
+    <p style="margin-bottom: 30px;">Get in touch directly to request your track or scan.</p>
     <a href="mailto:tamara.esseveld@live.nl" target="_top" onclick="window.location.href='mailto:tamara.esseveld@live.nl'; return false;" class="btn-primary">Send an Email</a>
-    <p style="margin-top: 20px; font-size: 14px; color: var(--grey);">Or subscribe to the <a href="https://laposta.nl/f/ssuhizunl3rw" target="_blank" style="color: var(--gold);">newsletter</a></p>
+    <p style="margin-top: 20px; font-size: 14px; color: var(--grey);">Or sign up for the <a href="https://laposta.nl/f/ssuhizunl3rw" target="_blank" style="color: var(--gold);">newsletter</a></p>
 </section>
 
-<footer style="padding: 40px 20px; text-align: center; background: var(--dark-bg); border-top: 1px solid #eee;">
+<footer style="padding: 40px 20px; text-align: center; background: white; border-top: 1px solid #eee;">
     <p style="font-family: 'Cinzel', serif; font-size: 11px; letter-spacing: 0.1em;">
         © 2026 CelestialElora | 
-        <a href="../voorwaarden.html" target="_blank" style="color: #b8964d; text-decoration: none;">Terms and Conditions</a>
+        <a href="voorwaarden.html" target="_blank" style="color: #b8964d; text-decoration: none;">Terms &amp; Conditions</a>
     </p>
 </footer> 
 
